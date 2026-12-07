@@ -10,12 +10,12 @@ class Vfox < Formula
 
   on_macos do
     on_intel do
-      url "https://github.com/version-fox/vfox/releases/download/v1.0.12/vfox_1.0.12_macos_x86_64.tar.gz"
-      sha256 "3577c62c2f681089092d715f4e5021680de32452ca2540078803545f661b9550"
+      url "https://github.com/version-fox/vfox/releases/download/v1.1.1/vfox_1.1.1_macos_x86_64.tar.gz"
+      sha256 "4fd1fd30440296d77f65a590a001345e79ba83b4160c5bff01b73366d3295301"
     end
     on_arm do
-      url "https://github.com/version-fox/vfox/releases/download/v1.0.12/vfox_1.0.12_macos_aarch64.tar.gz"
-      sha256 "aab23403d465806ba532d3b7b882cba3b3685a8d995e6ec888518515ee623f7f"
+      url "https://github.com/version-fox/vfox/releases/download/v1.1.1/vfox_1.1.1_macos_aarch64.tar.gz"
+      sha256 "69eb342c4cddddfd57c24f70e36da72eb42746e8419ba155e2499019198d35a9"
     end
   end
 
