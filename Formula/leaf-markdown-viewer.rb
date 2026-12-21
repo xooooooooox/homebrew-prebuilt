@@ -10,12 +10,12 @@ class LeafMarkdownViewer < Formula
 
   on_macos do
     on_intel do
-      url "https://github.com/RivoLink/leaf/releases/download/1.28.1/leaf-macos-x86_64"
-      sha256 "ca2b34a304c73a9f9bc71ddbf1056388c8334b064db24f37076c45a33fa37ccd"
+      url "https://github.com/RivoLink/leaf/releases/download/1.29.4/leaf-macos-x86_64"
+      sha256 "16f70da28c817b82e70cab7134af7db5837449c557e71a3307272844d48b33b0"
     end
     on_arm do
-      url "https://github.com/RivoLink/leaf/releases/download/1.28.1/leaf-macos-arm64"
-      sha256 "90b1906d670c580b1552d5701226b09d9e5d608b1341acf6ec921f44830d3015"
+      url "https://github.com/RivoLink/leaf/releases/download/1.29.4/leaf-macos-arm64"
+      sha256 "cd36ba33aa76da050565c04be99d958894e842ccc0b1b8248e01a53918ed4d78"
     end
   end
 
